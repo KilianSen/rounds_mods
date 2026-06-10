@@ -1,0 +1,12 @@
+﻿{
+  "name": "Warcrimes",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Sabotage cards that mess with your opponents' game clients. Geneva suggestions included.",
+  "dependencies": [
+    "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+    "willis81808-UnboundLib-3.2.14",
+    "willis81808-MMHook-1.0.0",
+    "Pykess-ModdingUtils-0.4.8"
+  ]
+}

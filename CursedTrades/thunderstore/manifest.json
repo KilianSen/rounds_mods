@@ -1,0 +1,12 @@
+{
+  "name": "CursedTrades",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Chaotic deck-manipulation cards that steal, trade, upgrade and scramble cards between players.",
+  "dependencies": [
+    "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+    "willis81808-UnboundLib-3.2.14",
+    "willis81808-MMHook-1.0.0",
+    "Pykess-ModdingUtils-0.4.8"
+  ]
+}

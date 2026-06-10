@@ -1,0 +1,11 @@
+{
+  "name": "ResourceCards",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Cursed ROUNDS cards that consume real hardware (RAM/CPU) on the local player's machine, plus reducer cards to free it.",
+  "dependencies": [
+    "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+    "willis81808-UnboundLib-3.2.14",
+    "willis81808-MMHook-1.0.0"
+  ]
+}

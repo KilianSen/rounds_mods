@@ -1,0 +1,11 @@
+{
+  "name": "PickStats",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Shows your current stats in an overlay during the card pick phase.",
+  "dependencies": [
+    "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+    "willis81808-UnboundLib-3.2.14",
+    "willis81808-MMHook-1.0.0"
+  ]
+}
